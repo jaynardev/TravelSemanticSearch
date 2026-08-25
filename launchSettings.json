@@ -1,0 +1,13 @@
+{
+  "profiles": {
+    "Docker Compose": {
+      "commandName": "DockerCompose",
+      "commandVersion": "1.0",
+      "serviceActions": {
+        "travel.api": "StartDebugging",
+        "ollama": "StartWithoutDebugging",
+        "pgvector": "StartWithoutDebugging"
+      }
+    }
+  }
+}
